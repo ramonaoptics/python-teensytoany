@@ -50,7 +50,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'Python TeensyToAny'
-copyright = "2019, Mark Harfouche"
+copyright = "2019-2027, Mark Harfouche"
 author = "Mark Harfouche"
 
 # The version info for the project you're documenting, acts as replacement
